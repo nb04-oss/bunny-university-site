@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bunny University</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #0d0d0d;
+      color: #fff;
+      font-family: 'Roboto', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      height: 100vh;
+      text-align: center;
+    }
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+    }
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 40px;
+      color: #b3b3b3;
+    }
+    a {
+      text-decoration: none;
+      padding: 15px 30px;
+      background: #ff004f;
+      color: #fff;
+      font-size: 1.2rem;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    a:hover {
+      background: #cc0040;
+    }
+  </style>
+</head>
+<body>
+  <h1>Bunny University</h1>
+  <p>Университет, где прокачиваются мужчины.<br>Без воды. Только практика.</p>
+  <a href="https://t.me/BunnyUniversity" target="_blank">Вступить в канал</a>
+</body>
+</html>
